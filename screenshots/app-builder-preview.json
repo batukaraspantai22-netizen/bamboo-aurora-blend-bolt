@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Sumber Daya Air Kota Banjar",
+      "hasCanvas": false,
+      "bodyTextLen": 735,
+      "bodyTextHash": "694d3fb3b074ec1ac95fd03e08b96779d25567878e47dd6bf1fd5d47bcf8bb42",
+      "bodyTextPrefix": "Sumber Daya Air Kota Banjar Langsung Ruang survey bersama 4s3yiu",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Sumber Daya Air Kota Banjar",
+      "hasCanvas": false,
+      "bodyTextLen": 698,
+      "bodyTextHash": "913e26f33d69339c9350e3e71feab318897dc410327fcd2426905bbc3b10a731",
+      "bodyTextPrefix": "Sumber Daya Air Kota Banjar Langsung Ruang survey bersama ckuuls",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
